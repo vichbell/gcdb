@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/style.css">
+    <!-- 페이지별 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/sub_tutorial1.css">
+
+    <!-- JS -->
+    <script src="/gcdb/js/jquery-1.12.3.js"></script>
+    <script src="/gcdb/js/script.js"></script>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+    <div class="headercon">
+        <h2><a href="/gcdb/index"><img src="/gcdb/img/logo.png" alt="GCDB로고"></a></h2>
+        <div class="menu">
+            <ul class="main">
+                <li><a>게임의 기초</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/tutorial1">육성 기초</a></li>
+                        <li><a href="/gcdb/tutorial2">콘텐츠 해금</a></li>
+                        <li><a href="/gcdb/tutorial3">심화편</a></li>
+                        <li><a href="/gcdb/tutorial4">코인 상점 교환</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>섬멸전</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/raid1star">★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid2star">★★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid3star">★★★ 섬멸전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>마수전공략</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/beast1">흐레스벨그</a></li>
+                        <li><a href="/gcdb/beast2">에이크쉬르니르</a></li>
+                        <li><a href="/gcdb/beast3">스콜&하티</a></li>
+                        <li><a href="/gcdb/beast4">니드호그</a></li>
+                        <li><a href="/gcdb/beast5">라타토스크</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>진각성</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/demongod">마신왕전</a></li>
+                        <li><a href="/gcdb/goddess">최고신전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">장비</a>
+                    <ul class="sub">
+                        <li><a href="#">파밍하는 법</a></li>
+                        <li><a href="https://docs.google.com/spreadsheets/d/1HmhhjDijf7Giqn4h1joQffa75H56Rx1HE17XmuVnIr0/edit?gid=1231647131#gid=1231647131"  target="_blank">캐릭별 추천 장비</a></li>
+                    </ul>
+                </li>
+            </ul>
+<!-- 
+            <ul class="main">
+                <li><a href="#">LR캐릭도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">성물도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+-->
+            <ul class="main">
+                <li><a href="https://www.youtube.com/playlist?list=PLezksZbgFAR5CLN5K2CxdWcTvwHXgq8u9" target="_blank">주점악보</a>
+                    <!--
+                    <ul class="sub">
+                        <li><a href="#">임시링크</a></li>
+                    </ul>
+                    -->
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+
+
+    <div class="area">
+
+<div class="area">
+    <div class="content">
+        <div class="cbox step1">
+            <h2>개성</h2>
+            <i>조건 충족시 해금되는 패시브효과입니다.</i>
+            <span>                        
+                <img src="/gcdb/img/subimg/tutorial1/passive.png" alt="개성아이콘">
+                <p>모든 캐릭터가 가지고 있는 고유의 패시브효과로 캐릭터의 전투스타일을 결정하는 핵심적인 효과입니다.
+                    이 효과에 따라 데미지를 넣는 딜러 포지션의 캐릭터, 아군을 도와주는 서포터 포지션,
+                    아군을 지켜주는 탱커 포지션 등의 역할이 결정됩니다.
+                </p>
+                <ul>
+                    <li><img src="/gcdb/img/subimg/tutorial1/range1.png" alt="전투참가/서브에서발동">전투 참가시 발동, 서브에서도 발동</li>
+                    <li><img src="/gcdb/img/subimg/tutorial1/range2.png" alt="PVP아이콘">PVP에서만 발동, PVP 제외</li>
+                    <li><img src="/gcdb/img/subimg/tutorial1/range3.png" alt="섬멸전아이콘">섬멸전에서만 발동, 섬멸전 제외</li>
+                    <li><img src="/gcdb/img/subimg/tutorial1/range4.png" alt="마수전아이콘">마수전에서만 발동, 마수전 제외</li>
+                    <li><img src="/gcdb/img/subimg/tutorial1/range5.png" alt="All">모든 콘텐츠 발동</li>
+                </ul>
+            </span>
+        </div>
+        
+        <div class="cbox step2">
+            <h2>진화</h2>
+            <i>캐릭터의 레벨 및 스텟 상한을 증가시킬 수 있는 시스템으로
+                R ▸ SR ▸ SSR ▸ UR 순으로 진화가 가능하며 일부 캐릭은 LR등급으로 진화가 가능합니다.
+            </i>
+            <span>
+                <ul>
+                    <li><img src="/gcdb/img/subimg/tutorial1/revolution1.jpg" alt="진화이미지1"><img src="/gcdb/img/subimg/tutorial1/revolution2.jpg" alt="진화이미지2">
+                        <p>
+                        재화를 소모해 최대 레벨을 올릴 수 있으며 이에 따라 스텟의 상한선이 늘어납니다.
+                        (위 이미지는 예시로 캐릭터마다 필요한 재화는 상이할 수 있습니다.)
+                        </p>
+                    </li>
+                    <li><img src="/gcdb/img/subimg/tutorial1/revolution3.jpg" alt="LR진화이미지">
+                        <p>
+                        캐릭터의 레벨 100, 6초각성 시 LR캐릭터로 진화를 시킬 수 있으며 진화시 개성, 스킬, 필살기의 효과가 변경됩니다.
+                        (위 이미지는 예시로 캐릭터마다 필요한 재화는 상이할 수 있습니다.)
+                        </p>
+                    </li>
+                </ul>
+            </span>
+        </div>
+
+        <div class="cbox step3">
+            <h2>각성</h2>
+            <i>각성버튼을 눌러 캐릭터의 능력치를 증가시킬 수 있습니다.
+                6각성 후 초각성이 가능하며 초각성까지 완료되면 진각성까지 가능합니다.
+            </i>
+            <span>
+                <ul>
+                    <li><img src="/gcdb/img/subimg/tutorial1/Awakened1.jpg" alt="각성이미지1">
+                    <img src="/gcdb/img/subimg/tutorial1/Awakened2.jpg" alt="각성이미지2">
+                    <img src="/gcdb/img/subimg/tutorial1/Awakened3.jpg" alt="각성이미지3">                            
+                        <p>
+                        각성시에는 특별한 조건은 필요없으며
+                        초각성 시 해당 캐릭터의 필살기 레벨을 초과해 각성시킬 경우 초각성코인이 3개 더 필요합니다.  <i>(ex : 필살기 4렙일때 6초각 진행시 기존에 필요한 재화 + 3초각코 + 3초각코)</i>
+                        진각성 시 해당 캐릭터의 레벨을 100, 초각성이 모두 완료된 상태여야만 진행이 가능합니다.                                                           
+                        (위 이미지는 예시로 캐릭터마다 필요한 재화는 상이할 수 있습니다.)
+                        </p>
+                    </li>
+                    <li>
+                        <b>Tip!</b>
+                        <i>ㆍ 풀 각성 증표, 만드는게 좋을까?</i>
+                        <div class="tipex">
+                            <p>일반 각성시 필요한 재화</p>
+                            <img src="/gcdb/img/subimg/tutorial1/tip1.png" alt="일반각성에 필요한 재화">
+                        </div>                                
+                        <div class="tipex">
+                            <p>풀 각성 증표 제작시 필요한 재화</p>
+                            <img src="/gcdb/img/subimg/tutorial1/tip2.png" alt="일반각성에 필요한 재화">
+                        </div>                                
+                        <p>오히려 필요로하는 각성의 근원이 많아져 추천하지 않습니다. 전 캐릭의 각성 작업이 완료되고 각성의 근원이 넘쳐 창고에 쌓이기 시작한 유저에게 추천드립니다.</p>
+                        
+                        <i>ㆍ 초각성, 진각성 어디까지 해야하나?</i>
+                        <p>초각성은 당장 사용할 캐릭이라면 최대한 해주시는 편이 좋습니다.
+                            진각성의 경우 필요한 재화로 전설인장이 있는데 인장의 우선 사용처는 LR캐릭터 제작이므로 후순위로 두셔도 괜찮습니다.
+                            콘텐츠 진행시 초각성은 필수 요소지만 진각성을 하지 않아 진행하지 못하는 콘텐츠는 코스튬 획득용 콘텐츠인 전사의 전당뿐입니다.
+                        </p>
+                    </li>
+                </ul>
+            </span>
+        </div>
+
+        <div class="cbox step4">
+            <h2>장비</h2>
+            <i>캐릭터에게 각 부위에 착용시킴으로써 능력치를 올려주는 아이템입니다.
+                장비에 따라 활성화되는 세트효과가 달라집니다.
+            </i>
+            <span>
+                <ul>
+                    <li><img src="/gcdb/img/subimg/tutorial1/item1.jpg" alt="장비이미지1">
+                    <img src="/gcdb/img/subimg/tutorial1/item2.jpg" alt="장비이미지2">
+                    <img src="/gcdb/img/subimg/tutorial1/item3.jpg" alt="장비이미지3">
+                        <p>
+                        재화를 소모해 장비를 강화할 수 있으며 장비 각성시 장비에 부가 효과가 생깁니다.
+                        장착시 해당 캐릭터의 능력치가 상승하며 같은 계열의 장비를 2,4개 착용시 세트 효과가 활성화됩니다.
+                        4세트(빨강)과 2세트(파랑)으로 착용해주시는 편이 장비를 교환하면서 쓰기 좋습니다.
+                        생철 <> 생불 이런식으로 교환시 편리해지기 위해서 입니다.
+                        </p>
+                    </li>
+                </ul>
+            </span>
+        </div>
+
+        <div class="cbox step5">
+            <h2>코스튬</h2>
+            <i>필살기가 동일한 캐릭터끼리 공유하는 치장아이템으로 능력치가 소폭 상승하는 효과가 있습니다.
+            </i>
+            <span>
+                <ul>
+                    <li><img src="/gcdb/img/subimg/tutorial1/costume1.png" alt="코스튬이미지1">                            
+                        <p>
+                        코스튬은 의상, 무기, 뷰티 3부위가 존재하며 각 부위별로 최대 5개의 코스튬을 장착시켜 능력치를 올릴 수 있습니다.
+                        </p>
+                    </li>
+                    <li>
+                        <b>Tip!</b>
+                        <i>ㆍ 코스튬이 마음에 들지 않는다면</i>
+                        <img src="/gcdb/img/subimg/tutorial1/costume2.png" alt="코스튬이미지2">
+                        <p>녹색 화살표로 능력치에 적용시킬 코스튬을 등록할 수 있으며 다른 코스튬을 누른 후 갈아입기를 통해 외형만 바꿀 수 있습니다.</p>
+                    </li>
+                </ul>
+            </span>
+        </div>
+        
+        <div class="cbox step6">
+            <h2>성물</h2>
+            <i>코스튬과 동일하게 필살기가 동일하다면 공유가 가능한 아이템으로 능력치 증가와 추가적인 패시브 효과가 달려있습니다.
+            </i>
+            <span>
+                <ul>
+                    <li><img src="/gcdb/img/subimg/tutorial1/holyrelic1.png" alt="성물이미지1"></li>
+                    <li><img src="/gcdb/img/subimg/tutorial1/holyrelic2.png" alt="성물이미지2">
+                        <p>
+                        개성과 마찬가지로 발동 범위와 효과가 적혀있으며 성물 강화를 통해 성물착용 시 올라가는 능력치를 더욱 증가시킬 수 있습니다.
+                        </p>
+                    </li>
+                </ul>
+            </span>
+        </div>
+    </div>
+</div>
+<footer>
+    <h2><a href="/gcdb/index"><img src="/gcdb/img/logof.png" alt="하단GCDB로고"></a></h2>
+    <div class="footerwrap">                    
+        <ul>
+            <li>본 사이트는 팬이 제작한 비공식 공략 사이트입니다.<br>
+                Netmarble과는 어떠한 공식적인 관계도 없으며,
+                사이트에 사용된 게임 관련 이미지, 데이터, 로고 및 상표에 대한 모든 권리는 Netmarble 및 해당 권리자에게 귀속됩니다.
+            </li>
+        </ul>
+        <address>© 2026 GrandCrossDataBase. Created & Operated by 비크벨의 아틀리에</address>
+    </div>
+</footer>
+    </div>
+
+</div>
+
+</body>
+</html>

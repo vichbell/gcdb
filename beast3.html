@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/style.css">
+    <!-- 페이지별 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/sub_beast3.css">
+
+    <!-- JS -->
+    <script src="/gcdb/js/jquery-1.12.3.js"></script>
+    <script src="/gcdb/js/script.js"></script>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+    <div class="headercon">
+        <h2><a href="/gcdb/index"><img src="/gcdb/img/logo.png" alt="GCDB로고"></a></h2>
+        <div class="menu">
+            <ul class="main">
+                <li><a>게임의 기초</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/tutorial1">육성 기초</a></li>
+                        <li><a href="/gcdb/tutorial2">콘텐츠 해금</a></li>
+                        <li><a href="/gcdb/tutorial3">심화편</a></li>
+                        <li><a href="/gcdb/tutorial4">코인 상점 교환</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>섬멸전</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/raid1star">★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid2star">★★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid3star">★★★ 섬멸전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>마수전공략</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/beast1">흐레스벨그</a></li>
+                        <li><a href="/gcdb/beast2">에이크쉬르니르</a></li>
+                        <li><a href="/gcdb/beast3">스콜&하티</a></li>
+                        <li><a href="/gcdb/beast4">니드호그</a></li>
+                        <li><a href="/gcdb/beast5">라타토스크</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>진각성</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/demongod">마신왕전</a></li>
+                        <li><a href="/gcdb/goddess">최고신전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">장비</a>
+                    <ul class="sub">
+                        <li><a href="#">파밍하는 법</a></li>
+                        <li><a href="https://docs.google.com/spreadsheets/d/1HmhhjDijf7Giqn4h1joQffa75H56Rx1HE17XmuVnIr0/edit?gid=1231647131#gid=1231647131"  target="_blank">캐릭별 추천 장비</a></li>
+                    </ul>
+                </li>
+            </ul>
+<!-- 
+            <ul class="main">
+                <li><a href="#">LR캐릭도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">성물도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+-->
+            <ul class="main">
+                <li><a href="https://www.youtube.com/playlist?list=PLezksZbgFAR5CLN5K2CxdWcTvwHXgq8u9" target="_blank">주점악보</a>
+                    <!--
+                    <ul class="sub">
+                        <li><a href="#">임시링크</a></li>
+                    </ul>
+                    -->
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+
+
+    <div class="area">
+<div class="mainarea">
+    <div class="content">
+        <div class="cbox step0">
+            <h2>스콜 하티</h2>
+            <img src="/gcdb/img/subimg/beast/beast3.png" alt="스콜하티 이미지">
+            <div class="video">
+                <iframe
+                    src="https://www.youtube.com/embed/I94cKvq5qVg"
+                    title="스콜 하티 정석 공략"
+                    frameborder="0" allow="accelerometer;"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+            <div class="text">
+                <b>본 영상은 참고용 영상입니다.</b>
+                <p>현재는 스펙 인플레로 기믹을 거의 무시하다시피 넘길 수 있지만, 어려움을 겪는 사람들을 위해 참고하시길 바랍니다.
+                    Auto 기능을 지원하지 않는 마수전입니다.
+                
+                    <span>주 공격 대상은 현재 남은 체력이 가장 적은 영웅이며, 모두 동일하다면 가장 좌측에 배치한 영웅이 됩니다.</span>
+
+                    <b>영상 속 캐릭이 아닌 각 캐릭이 수행하는 역할을 중심적으로 봐주시면 됩니다.</b>
+                </p>
+            </div>
+        </div>
+
+        <div class="recdeck">
+            <h2>덱 편성 방법</h2>
+            <i>1 ~ 3층을 클리어하기 위한 덱으로 빠른 클리어를 목표로 하는게 아닌, 안정적인 클리어를 목표로 하는 덱 구성임을 안내드립니다.</i>
+            <ul>
+                <li><img src="/gcdb/img/subimg/beast/b31.png" alt="정석덱">
+                <div class="deckinfo">
+                    <h3>아직 스펙이 모자라서 데미지가 부족하고 공격들이 아프다면</h3>
+                    <p>전용 캐릭인 <b>[암약의 구원자] 방랑자 도나르</b>와 자세 해제와 점화 면역인 <b>[광휘의 주인] 태양신 프레이</b>와 함께
+                    안정적인 체력관리를 위한 <b>[새로운 신화] 왕녀 엘리자베스</b>를, 나머지 한자리는 강력한 딜러 등을 넣어 구성하는걸 추천합니다.
+                    </p>
+                </div>                        
+                </li>
+            </ul>
+        </div>
+        <div class="recdeck">
+            <h2>추천 덱 편성</h2>
+            <i>빠른 클리어가 목적인 덱으로 소개드린 덱 외에도 다양한 구성으로 클리어가 가능합니다.</i>
+            <ul>
+                <li><img src="/gcdb/img/subimg/beast/bd31.png" alt="불명덱">
+                <div class="deckinfo">
+                    <h3>안정적인 딜찍누덱</h3>
+                    <p>프레이의 자세해제, 녹티르의 디버프 관리 및 체력회복, 토르와 멀스카의 추가타로 클리어가 가능한 조합입니다.
+                    </p>
+                </div>                        
+                </li>
+
+                <li><img src="/gcdb/img/subimg/beast/bd32.png" alt="인간덱">
+                <div class="deckinfo">
+                    <h3>안정적인 딜찍누덱2</h3>
+                    <p>나시앤스로 체력회복과 자세해제, 나머지는 전부 강력한 데미지를 낼 수 있는 조합입니다.
+                    </p>
+                </div>
+                </li>
+
+                <li><img src="/gcdb/img/subimg/beast/bd33.png" alt="인간덱">
+                <div class="deckinfo">
+                    <h3>많은 광역기</h3>
+                    <p>타겟팅 마저 귀찮아 많은 광역기로 쓸어버리는 조합입니다.
+                    </p>
+                </div>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="cbox step1">
+            <h2>1층</h2>
+            <span>
+                <ul>                            
+                    <li><div class="text">
+                        <b>ㆍ 1페이즈</b>
+                        <i>특징 : X</i>
+                        <p>크게 주목해야할 할 특징은 없습니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 2페이즈</b>
+                        <i>특징 : X</i>
+                        <p>크게 주목해야할 할 특징은 없습니다.
+                        </p>
+                        </div>
+                    </li>
+                    
+                    <li><div class="text">
+                        <b>ㆍ 3페이즈</b>
+                        <i>특징 : 두 마수를 한 턴에 다 잡아야 합니다.</i>
+                        <p>과거보다 더 너프를 먹어 데미지를 입히기 쉬워졌습니다.
+                            마수를 같은 턴 안에 따로 따로 잡아도 되지만 하나 잡고 다음턴에 하나 잡으려하면 어려울 수 있습니다.
+                            마수가 2마리라 마수 패시브도 2배씩 적용되고 있으며, 스콜(하양)은 점화를, 하티(검정)은 각종 디버프를 부여합니다.
+                        </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+        </div>
+        <div class="cbox step1">
+            <h2>2층</h2>
+            <span>
+                <ul>
+                    <li><div class="text">
+                        <b>ㆍ 1페이즈</b>
+                        <i>특징 : 턴 마다 점화 부여</i>
+                        <p>디버프가 7개 이상인 상태에서 스콜 턴 시작시 화상디버프를 부여합니다.
+                            화상 : 회색 디버프로 최대 생명력의 40% 피해를 입히며 중첩이 가능합니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 2페이즈</b>
+                        <i>특징 : 턴 마다 각종 디버프 스킬 부여</i>
+                        <p>공격 관련 능력 감소, 자세 스킬 사용 불가, 버프 스킬 사용 불가, 2성이상 스킬 사용 불가 및 턴 종료시 랭크다운 디버프를 걸며
+                            빙결 상태로 만드는 마수 공격도 있습니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 3페이즈</b>
+                        <i>특징 : 각 마수별로 5번의 공격으로 죽지 않으면 1회 소생 버프 부여</i>
+                        <p>마수가 5번의 공격을 맞고 견디면 1회 한정으로 회색 소생 버프가 부여됩니다.
+                            스콜(하양) : 1페이즈처럼 점화와 화상을 걸며, 디버프 면역 버프를 갖고 있다면 마수턴 시작시 모든 버프가 해제됩니다.
+                            하티(검정) : 2페이즈처럼 디버프와 빙결을 걸며, 공격력 버프를 갖고 있다면 마수턴 시작시 모든 버프가 해제됩니다.
+                        </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+        </div>
+        <div class="cbox step1">
+            <h2>3층</h2>
+            <span>
+                <ul>
+                    <li><div class="text">
+                        <b>ㆍ 1페이즈</b>
+                        <i>특징 : 턴 마다 점화 부여</i>
+                        <p>디버프가 7개 이상인 상태에서 스콜 턴 시작시 화상 디버프를 부여합니다.
+                            화상 : 회색 디버프로 최대 생명력의 40% 피해를 입히며 중첩이 가능합니다.
+                            옆에 작은 하티의 자세 스킬에 도발이 붙어있습니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 2페이즈</b>
+                        <i>특징 : 턴 마다 각종 디버프 스킬 부여</i>
+                        <p>공격 관련 능력 감소, 자세 스킬 사용 불가, 버프 스킬 사용 불가, 2성이상 스킬 사용 불가 및 턴 종료시 랭크다운 디버프를 걸며
+                            빙결 상태로 만드는 마수 공격도 있습니다.
+                            옆에 작은 스콜의 자세 스킬에 도발이 붙어있습니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 3페이즈</b>
+                        <i>특징 : 2층 3페이즈와 유사하지만 더 쉬운 조건</i>
+                        <p>스콜(하양) : 1페이즈처럼 점화와 화상을 걸며, 디버프 면역 버프를 갖고 있다면 마수턴 시작시 모든 버프가 해제됩니다.
+                            하티(검정) : 2페이즈처럼 디버프와 빙결을 걸며, 공격력 버프를 갖고 있다면 마수턴 시작시 모든 버프가 해제됩니다.
+
+                            소생버프가 사라졌습니다. 덱과 상황에 맞게 성가신 마수를 우선적으로 잡아주시면 됩니다.
+                            프레이나 왕멜 등 점화 면역이거나 관리가 가능하다면 하티를 먼저 잡는 편이 수월합니다.
+                        </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+        </div>
+        
+
+        <div class="cbox step00">
+            <img src="/gcdb/img/subimg/beast/beast3.png" alt="에이크쉬르니르 이미지">
+            <div class="video">
+                <iframe
+                    src="https://www.youtube.com/embed/UreKORBHtC8"
+                    title="초월 에이크쉬르니르 정석 공략"
+                    frameborder="0" allow="accelerometer;"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+            <div class="text">
+                <b>본 영상은 참고용 영상입니다.</b>
+                <p>매주 첫 입장은 무료, 이후 입장은 강물의 근원을 1개 소비하여 입장이 가능합니다.
+                    스콜하티 성물 15개를 만들면 1~3층 안돌고도 바로 4층 입장이 가능합니다.
+                    
+                    <span>주 공격 대상은 현재 남은 체력이 가장 적은 영웅이며 모두 동일하다면 가장 좌측에 배치한 영웅이 됩니다.</span><br>
+                    <b>영상 속 캐릭이 아닌 각 캐릭이 수행하는 역할을 중심적으로 봐주시면 됩니다.</b>                        
+                </p>
+            </div>
+        </div>
+
+        <div class="recdeck">
+            <h2>덱 편성 방법</h2>
+            <i>4층을 클리어하기 위한 덱으로 빠른 클리어를 목표로 하는게 아닌, 안정적인 클리어를 목표로 하는 덱 구성임을 안내드립니다.</i>
+            <ul>
+                <li><img src="/gcdb/img/subimg/beast/b34.png" alt="4층덱">
+                <div class="deckinfo">
+                    <h3>구성 방법</h3>
+                    <p>전용 캐릭이자 악연을 이용한 <b>[암약의 구원자] 방랑자 도나르</b>로 랭크업을
+                    2, 3페이즈를 대비해 디버프 관리가 가능하면서 특히 면역이 있는 캐릭을 추천드립니다.
+                    딜러 한자리 구성과 나머지 추가 자리는 추가적인 딜러 혹은 자세해제나 필살기 게이지를 줄일 수 있는 부수적인 캐릭을 편성하시면 좋습니다.
+                    </p>
+                </div>
+                </li>
+                <li><img src="/gcdb/img/subimg/beast/b33.png" alt="4층덱">
+                <div class="deckinfo">
+                    <h3>구하기 쉬운 캐릭으로 편성한 구성입니다.</h3>
+                    <p>전용 캐릭이자 악연을 이용한 <b>[암약의 구원자] 방랑자 도나르</b>로 랭크업을, 2, 3페이즈의 디버프는 <b>[새로운 신화] 왕녀 엘리자베스</b>와
+                    <b>[시대의 종언]마신왕 멜리오다스</b>를 통해 관리를 해주고 광역 필살기 제거가 있으며 멜리오다스의 시너지를 받기 용이한 <b>고서</b>를 사용해주시면 좋습니다.
+                    랭크업 스킬 사용시 마수의 능력치가 증가하므로 가급적이면 <b>[리오네스의 영웅] 성기사 고서</b> 편성을 추천드리고, 없다면 코서, 할고 등을 사용하셔도 괜찮습니다.
+                    </p>
+                </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="recdeck">
+            <h2>추천 덱 편성</h2>
+            <i>4층을 빠르게 클리어 하기 위한 추천 조합입니다.</i>
+            <ul>
+                <li><img src="/gcdb/img/subimg/beast/b35.png" alt="4층덱">
+                <div class="deckinfo">
+                    <h3>정석이자 제일 안정적이고 빠른 조합</h3>
+                    <p>별도로 추가적인 카드를 모을 필요가 없어 턴을 기다릴 필요가 없어 안정적이며
+                        릴리아의 광역 필살기 견제기 하나로 두마리 필살기 게이지를 깎아낼 수 있으며 어빌리티 대신 필살기를 이용한 버프제거로 나시 필살기도 유지되는 것또한 장점입니다.
+                        멀스카의 패만 잘 떠준다면 매우 빠른 클리어도 가능한 조합입니다.
+                    </p>
+                </div>
+                </li>
+                <li><img src="/gcdb/img/subimg/beast/b36.png" alt="4층덱">
+                <div class="deckinfo">
+                    <h3>조금 더 빠른 조합</h3>
+                    <p>1페이즈부터 원턴킬이 가능해 빠른 돌파가 가능하지만 프리실라의 버프는 면역이 아니기 때문에 강탈을 견뎌낼 스펙이 요구된다는 점,
+                        멜리 의존도가 커서 강력 추천할만한 조합은 아닙니다.
+                        개인적으로 이 덱을 사용할 바엔 위 덱에서 릴리아 대신 록시를 사용할 듯 싶네요.
+                    </p>
+                </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="cbox step1">
+            <h2>4층</h2>
+            <span>
+                <ul>
+                    <li><div class="text">
+                        <b>ㆍ 1페이즈</b>
+                        <i>특징 : 달의 파동</i>
+                        <p>자세 잡은 하티를 공격시 유저에게 달빛을 제거하고 달의 파동을 부여합니다. 자세해제 시 2턴간 달빛 버프를 부여합니다.
+                            스콜은 달의 파동 당 치명타 확률과 치명타 피해가 증가하고 달빛 버프가 없는 적에게 받는 피해가 100% 감소합니다.
+                            스콜의 필살기를 맞으면 달빛 버프가 제거됩니다.
+
+                            <em>달빛 : 공격 관련 능력 40% 증가, 실명(필살기를 제외한 스킬이 빗나감) 면역</em>
+                        </p>
+                        </div>
+                    </li>                           
+                    <li><div class="text">
+                        <b>ㆍ 2페이즈</b>
+                        <i>특징 : 태양의 파동</i>
+                        <p>자세 잡은 스콜을 공격시 유저에게 햇빛을 제거하고 태양의 파동을 부여합니다. 자세해제 시 2턴간 달빛 버프를 부여합니다.
+                            하티는 태양의 파동 당 치명타 확률과 치명타 피해가 증가하고 달빛 버프가 없는 적에게 받는 피해가 100% 감소합니다.
+                            하티의 필살기를 맞으면 햇빛 버프가 제거됩니다.
+
+                            <em>햇빛 : 공격 관련 능력 40% 증가, 빙결 면역</em>
+                        </p>
+                        </div>
+                    </li>                           
+                    <li><div class="text">
+                        <b>ㆍ 3페이즈</b>
+                        <i>특징 : 여명의 빛</i>
+                        <p>여명의 빛이 없는 경우 최대 체력의 5%에 해당하는 데미지만 입으며, 마수가 혼자 남을 경우 능력치가 대폭 상승합니다.
+                            마수 공격시 관련한 파동을 부여하며 파동 당 치명타 확률과 치명타 피해가 증가하고, 같은 파동 5개 중첩시 실명 혹은 빙결이 됩니다.
+
+                            카드 하나로 필살기 게이지를 3칸이상 제거하면 마수에 맞는 버프를 부여합니다.
+                            스콜의 필살기 게이지를 줄였다면 햇빛을, 하티의 필살기 게이지를 줄였다면 달빛을 2턴간 부여합니다.
+
+                            버프가 모두 적용중이라면 두 버프를 제거하고 여명의 빛을 부여하며, 마수의 딜브레이크를 제거합니다.
+
+                            <em>여명의 빛 : 모든 능력치 40% 증가, 빙결과 실명 면역</em>
+                        </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+        </div>
+    </div>
+</div>
+<footer>
+    <h2><a href="/gcdb/index"><img src="/gcdb/img/logof.png" alt="하단GCDB로고"></a></h2>
+    <div class="footerwrap">                    
+        <ul>
+            <li>본 사이트는 팬이 제작한 비공식 공략 사이트입니다.<br>
+                Netmarble과는 어떠한 공식적인 관계도 없으며,
+                사이트에 사용된 게임 관련 이미지, 데이터, 로고 및 상표에 대한 모든 권리는 Netmarble 및 해당 권리자에게 귀속됩니다.
+            </li>
+        </ul>
+        <address>© 2026 GrandCrossDataBase. Created & Operated by 비크벨의 아틀리에</address>
+    </div>
+</footer>
+    </div>
+
+</div>
+
+</body>
+</html>

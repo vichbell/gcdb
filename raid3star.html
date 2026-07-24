@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/style.css">
+    <!-- 페이지별 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/sub_raid3star.css">
+
+    <!-- JS -->
+    <script src="/gcdb/js/jquery-1.12.3.js"></script>
+    <script src="/gcdb/js/script.js"></script>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+    <div class="headercon">
+        <h2><a href="/gcdb/index"><img src="/gcdb/img/logo.png" alt="GCDB로고"></a></h2>
+        <div class="menu">
+            <ul class="main">
+                <li><a>게임의 기초</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/tutorial1">육성 기초</a></li>
+                        <li><a href="/gcdb/tutorial2">콘텐츠 해금</a></li>
+                        <li><a href="/gcdb/tutorial3">심화편</a></li>
+                        <li><a href="/gcdb/tutorial4">코인 상점 교환</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>섬멸전</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/raid1star">★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid2star">★★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid3star">★★★ 섬멸전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>마수전공략</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/beast1">흐레스벨그</a></li>
+                        <li><a href="/gcdb/beast2">에이크쉬르니르</a></li>
+                        <li><a href="/gcdb/beast3">스콜&하티</a></li>
+                        <li><a href="/gcdb/beast4">니드호그</a></li>
+                        <li><a href="/gcdb/beast5">라타토스크</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>진각성</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/demongod">마신왕전</a></li>
+                        <li><a href="/gcdb/goddess">최고신전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">장비</a>
+                    <ul class="sub">
+                        <li><a href="#">파밍하는 법</a></li>
+                        <li><a href="https://docs.google.com/spreadsheets/d/1HmhhjDijf7Giqn4h1joQffa75H56Rx1HE17XmuVnIr0/edit?gid=1231647131#gid=1231647131"  target="_blank">캐릭별 추천 장비</a></li>
+                    </ul>
+                </li>
+            </ul>
+<!-- 
+            <ul class="main">
+                <li><a href="#">LR캐릭도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">성물도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+-->
+            <ul class="main">
+                <li><a href="https://www.youtube.com/playlist?list=PLezksZbgFAR5CLN5K2CxdWcTvwHXgq8u9" target="_blank">주점악보</a>
+                    <!--
+                    <ul class="sub">
+                        <li><a href="#">임시링크</a></li>
+                    </ul>
+                    -->
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+
+
+    <div class="area">
+<div class="area">
+    <div class="content">
+        <div class="cbox step0">
+            <h2>★★★ 섬멸전</h2>
+            <b>★★★ 섬멸전은 하루 한번만, 최대 3번 호출 가능하며 같은 날 ★★ 섬멸전은 호출 할 수 없습니다.
+                <span>(6개의 보스전 중 인듀라를 호출한 보스전에선 벨모스, 원초 마신을 부를 수 없습니다.)</span></b>
+        </div>
+        <div class="cbox step1">
+            <h2>인듀라</h2>
+            <span>
+                <ul>
+                    <li><img src="/gcdb/img/subimg/raid/indura.png" alt="붉은 마신 이미지">
+                        <div class="text">
+                            <b>난이도 : Hell 기준</b>
+                            <i>특징 : 속력, 빛, 어둠 속성 영웅만 편성 가능</i>
+                            <p><span>- 기믹</span>
+                            ㆍ 1페이즈 : 매턴 업보 부여, 반격피해를 입을 시 업보 제거
+                            &emsp; &emsp; &emsp; &emsp; &nbsp;회복, 디버프 스킬 사용시 반격 피해 감소
+                            &emsp; &emsp; &emsp; &emsp; &nbsp;기절, 석화, 빙결 사용 시 반격 피해 무효<br>
+                            ㆍ 2페이즈 : 매턴 주는 피해량 증가, 받는 피해량 감소 제거/ 기절, 석화, 빙결 사용 시 해당 턴 주는 피해량은 증가되지 않음 
+                            &emsp; &emsp; &emsp; &emsp; &nbsp;홀수 턴마다 포효 상태(피격시 2턴간 산화부여) / 2랭크 이상 스킬 3장 이상 사용시 포효 디버프 제거<br>
+                            ㆍ 3페이즈 : 매턴 근거리ㆍ원거리 회피 상태 / 필살기 사용시 회피 상태 제거
+                            &emsp; &emsp; &emsp; &emsp; &nbsp;홀수 턴마다 필살기 불가 및 차단효과 부여
+                            &emsp; &emsp; &emsp; &emsp; &nbsp;다른 종류의 스킬 3회 사용시 모든 캐릭터의 필살기 게이지 +1칸 (ex : 디버프, 버프, 공격 / 회복 디버프 공격 등)
+                            &emsp; &emsp; &emsp; &emsp; &nbsp;남은 체력에 따라 인듀라에게 버프 부여 (방관능, 생관능, 5% 이하 시 무적)
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+
+            <div class="tip">
+                <h2>추천 덱</h2>
+                <ul>
+                    <li class="title">정석덱</li>
+                    <li class="info">각 페이즈 별 기믹을 충족시켜 안정적인 클리어를 목표로 하는 덱입니다.</li>
+                    <li class="deck"><img src="/gcdb/img/subimg/raid/ind1.png" alt="요정덱">
+                    <p>요정덱</p>
+                    <i>LR킹을 중심으로 석화와 회복, 알파를 통해 첫턴 업보를 무시할 수 있습니다.
+                    </i>
+                    </li>
+                    <li class="deck"><img src="/gcdb/img/subimg/raid/ind2.png" alt="불명덱">
+                    <p>불명덱</p>
+                    <i>속프레이를 중심으로 한 불명덱으로 상대 조합에 따라 감마 자리에 성진우, 토르 등을 넣어 클리어가 가능합니다.
+                    </i>
+                    </li>
+
+                    <li class="title t2nd">딜찍덱</li>
+                    <li class="info">1페이즈를 원턴킬을 내어 빠르게 넘어가거나 업보를 무시하는 덱입니다.</li>
+                    <li class="deck"><img src="/gcdb/img/subimg/raid/pind1.png" alt="불명덱">
+                    <p>인간덱</p>
+                    <i>LR록시의 추가타와 쇼우의 자체 빙결을 이용한 덱으로 현 인간덱 딜찍누의 정점인 덱입니다.
+                        데미지는 미카사가, 혹시 모를 딜계산의 부족이나 체력관리에 여유가 없다면 속스틴을 추천드립니다.
+                    </i>
+                    </li>
+                    <li class="deck"><img src="/gcdb/img/subimg/raid/pind2.png" alt="불명덱">
+                    <p>인간덱</p>
+                    <i>쇼우가 없거나 랜슬롯이 없는 덱으로
+                        능력치 뻠핑은 2턴간만 지속되서 후반으로 갈수록 반의 역할이 줄어들어 아쉬운 덱입니다.
+                    </i>
+                    </li>
+                    <li class="deck"><img src="/gcdb/img/subimg/raid/pind3.png" alt="불명덱">
+                    <p>인간덱</p>
+                    <i>복귀 유저를 위한 덱으로 성진우의 역할은 반과 동일하나 길어질수록 반보다는 데미지를 좀 더 기대해 볼 수 있습니다.
+                    </i>
+                    </li>
+                    <li class="deck"><img src="/gcdb/img/subimg/raid/pind4.png" alt="불명덱">
+                    <p>인간덱</p>
+                    <i>복귀 유저를 위한 덱으로 미카사와 속스틴을 둘 다 채용해 데미지를 최대한 극대화하는 덱으로 요구 스펙이 높은 편입니다.
+                    </i>
+                    <li class="deck"><img src="/gcdb/img/subimg/raid/ind3.png" alt="마신덱">
+                    <p>마신덱</p>
+                    <i>압신왕의 보호막으로 업보 데미지를 커버하면서 LR큐잭의 개성을 이용해 딜을 넣는 덱이지만
+                        1, 2페이즈는 상대에게 맡겨야 하는 단점이 존재합니다.
+                    </i>
+                    </li>
+
+                    <li class="line">위 덱 외에도 다양한 덱이 존재하며 스펙에 따라 요정덱, 불명덱 + 인간덱 구성 등 다양한 조합으로 클리어가 가능합니다.</li>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<footer>
+    <h2><a href="/gcdb/index"><img src="/gcdb/img/logof.png" alt="하단GCDB로고"></a></h2>
+    <div class="footerwrap">                    
+        <ul>
+            <li>본 사이트는 팬이 제작한 비공식 공략 사이트입니다.<br>
+                Netmarble과는 어떠한 공식적인 관계도 없으며,
+                사이트에 사용된 게임 관련 이미지, 데이터, 로고 및 상표에 대한 모든 권리는 Netmarble 및 해당 권리자에게 귀속됩니다.
+            </li>
+        </ul>
+        <address>© 2026 GrandCrossDataBase. Created & Operated by 비크벨의 아틀리에</address>
+    </div>
+</footer>
+    </div>
+
+</div>
+
+</body>
+</html>

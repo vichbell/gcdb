@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/style.css">
+    <!-- 페이지별 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/sub_beast2.css">
+
+    <!-- JS -->
+    <script src="/gcdb/js/jquery-1.12.3.js"></script>
+    <script src="/gcdb/js/script.js"></script>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+    <div class="headercon">
+        <h2><a href="/gcdb/index"><img src="/gcdb/img/logo.png" alt="GCDB로고"></a></h2>
+        <div class="menu">
+            <ul class="main">
+                <li><a>게임의 기초</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/tutorial1">육성 기초</a></li>
+                        <li><a href="/gcdb/tutorial2">콘텐츠 해금</a></li>
+                        <li><a href="/gcdb/tutorial3">심화편</a></li>
+                        <li><a href="/gcdb/tutorial4">코인 상점 교환</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>섬멸전</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/raid1star">★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid2star">★★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid3star">★★★ 섬멸전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>마수전공략</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/beast1">흐레스벨그</a></li>
+                        <li><a href="/gcdb/beast2">에이크쉬르니르</a></li>
+                        <li><a href="/gcdb/beast3">스콜&하티</a></li>
+                        <li><a href="/gcdb/beast4">니드호그</a></li>
+                        <li><a href="/gcdb/beast5">라타토스크</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>진각성</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/demongod">마신왕전</a></li>
+                        <li><a href="/gcdb/goddess">최고신전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">장비</a>
+                    <ul class="sub">
+                        <li><a href="#">파밍하는 법</a></li>
+                        <li><a href="https://docs.google.com/spreadsheets/d/1HmhhjDijf7Giqn4h1joQffa75H56Rx1HE17XmuVnIr0/edit?gid=1231647131#gid=1231647131"  target="_blank">캐릭별 추천 장비</a></li>
+                    </ul>
+                </li>
+            </ul>
+<!-- 
+            <ul class="main">
+                <li><a href="#">LR캐릭도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">성물도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+-->
+            <ul class="main">
+                <li><a href="https://www.youtube.com/playlist?list=PLezksZbgFAR5CLN5K2CxdWcTvwHXgq8u9" target="_blank">주점악보</a>
+                    <!--
+                    <ul class="sub">
+                        <li><a href="#">임시링크</a></li>
+                    </ul>
+                    -->
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+
+
+    <div class="area">
+<div class="mainarea">
+    <div class="content">
+        <div class="cbox step0">
+            <h2>에이크쉬르니르</h2>
+            <img src="/gcdb/img/subimg/beast/beast2.png" alt="에이크쉬르니르 이미지">
+            <div class="video">
+                <iframe
+                    src="https://www.youtube.com/embed/zhsU0THDsNg"
+                    title="에이크쉬르니르 정석 공략"
+                    frameborder="0" allow="accelerometer;"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+            <div class="text">
+                <b>본 영상은 참고용 영상입니다.</b>
+                <p>현재는 스펙 인플레로 기믹을 거의 무시하다시피 넘길 수 있으며,
+                    현재 1~3층까지는 Auto기능 추가 수동으로 돌 일이 적긴하지만 어려움을 겪는 사람들을 위해 참고하시길 바랍니다.
+                
+                    <span>주 공격 대상은 최대 체력이 제일 낮은 속력 속성 영웅입니다.</span>
+
+                    <b>영상 속 캐릭이 아닌 각 캐릭이 수행하는 역할을 중심적으로 봐주시면 됩니다.</b>
+                </p>
+            </div>
+        </div>
+
+        <div class="recdeck">
+            <h2>덱 편성 방법</h2>
+            <i>1 ~ 3층을 클리어하기 위한 덱으로 빠른 클리어를 목표로 하는게 아닌, 안정적인 클리어를 목표로 하는 덱 구성임을 안내드립니다.</i>
+            <ul>
+                <li><img src="/gcdb/img/subimg/beast/b21.png" alt="도발캐">
+                <div class="deckinfo">
+                    <h3>아직 스펙이 모자라서 데미지가 부족하고 공격들이 아프다면</h3>
+                    <p>전용 캐릭인 <b>[뱀을 재우는 자] 세계뱀 요르문간드</b>와 자세 기믹을 파훼하기 위한 보호막 캐릭과 기타 근력, 체력 속성 캐릭을 구성하는 걸 추천드립니다.
+                    </p>
+                </div>
+                </li>
+            </ul>
+        </div>
+        <div class="recdeck">
+            <h2>추천 덱 편성</h2>
+            <i>3층까지 클리어가 어렵지 않다면 빠르게 클리어 가능한 추천덱입니다.</i>
+            <ul>
+                <li><img src="/gcdb/img/subimg/beast/bd21.png" alt="반격덱">
+                <div class="deckinfo">
+                    <h3>딜브레이크를 파괴</h3>
+                    <p>마수의 딜 브레이크는 상대 턴에 받는 피해뿐, 반격은 마수 본인턴에 받기 때문에 반격 한방에 죽일 수 있습니다.
+                        스쿨드 외에도 다른 강력한 반격 캐릭들도 가능합니다.
+                    </p>
+                </div>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="cbox step1">
+            <h2>1층</h2>
+            <span>
+                <ul>
+                    <li><div class="text">
+                        <b>ㆍ 모든 페이즈</b>
+                        <i>특징 : 짝수 페이즈 공통 패널티</i>
+                        <p>근>체>속 순으로 스킬을 사용해야 합니다. 순서는 상관없지만 체>체 이런식으로 사용시 패널티가 생깁니다.
+                            1층에서의 신호 위반 패널티는 <span class="strike">모든 아군 캐릭 공격 스킬 사용 불가</span> 모든 아군 캐릭터의 공격력 감소하는 디버프에 걸립니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 1페이즈</b>
+                        <i>특징 : X</i>
+                        <p>크게 주목해야할 할 특징은 없습니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 2페이즈</b>
+                        <i>특징 : 신호등 기믹을 지키지 않으면 디버프 효과가 발생합니다.</i>
+                        <p>신호를 어길 시 패널티가 발생합니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 3페이즈</b>
+                        <i>특징 : 딜 브레이크(상대 턴에 각 공격으로 받는 데미지는 N%를 초과하지 않음)의 등장</i>
+                        <p>추가타 스킬을 이용하거나 반격 스킬로 마수 턴에 큰 데미지를 입혀 쓰러뜨릴수도 있습니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 4페이즈</b>
+                        <i>특징 : 딜 브레이크 등장, 신호등 기믹</i>
+                        <p>신호를 어길 시 패널티가 발생하며 딜 브레이크가 있습니다.
+                            추가타 스킬을 이용하거나 반격 스킬로 마수 턴에 큰 데미지를 입혀 쓰러뜨릴수도 있습니다.
+                        </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+        </div>
+        <div class="cbox step1">
+            <h2>2층</h2>
+            <span>
+                <ul>
+                    <li><div class="text">
+                        <b>ㆍ 모든 페이즈</b>
+                        <i>특징 : 짝수 페이즈 공통 패널티</i>
+                        <p>근>체>속 순으로 스킬을 사용해야 합니다. 순서는 상관없지만 체>체 이런식으로 사용시 패널티가 생깁니다.
+                            2층에서의 신호 위반 패널티는 신호를 어긴 캐릭터가 빙결상태에 걸립니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 1페이즈</b>
+                        <i>특징 : 딜 브레이크 등장</i>
+                        <p>추가타 스킬을 이용하거나 반격 스킬로 마수 턴에 큰 데미지를 입혀 쓰러뜨릴수도 있습니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 2페이즈</b>
+                        <i>특징 : 딜 브레이크 등장, 신호등 기믹</i>
+                        <p>받는 피해 감소가 있으며 신호등 한 사이클을 굴리면 해제됩니다. (과거엔 받피감대신 데미지 1 고정)
+                            신호를 어길 시 패널티가 발생하며 짝수 턴마다 빙결상태가 된 아군이 없다면 즉사기에 전멸할 수 있습니다.
+                            짝수턴이 되기 전 페이즈를 넘기거나 신호를 어겨 일부러 빙결상태에 빠져 즉사기를 회피하면 됩니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 3페이즈</b>
+                        <i>특징 : 딜 브레이크 등장</i>
+                        <p>3턴째에 카드를 삭제하는 스킬을 사용하는데 삭제당하면 마수의 기본 능력치가 40% 증가하므로 이 부분은 주의하셔야 합니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 4페이즈</b>
+                        <i>특징 : 딜 브레이크 등장, 신호등 기믹</i>
+                        <p>3턴마다 마수가 자세를 잡는데 자세해제 스킬로 해제되지 않으며 공관능 증가와 받피감 등으로 튼튼하고 강력해집니다.
+                            신호등 한 사이클을 돌리면 자세가 해제되며 보호막이 있다면 반격 피해를 받지 않습니다.                                    
+                        </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+        </div>
+        <div class="cbox step1">
+            <h2>3층</h2>
+            <span>
+                <ul>
+                    <li><div class="text">
+                        <b>ㆍ 모든 페이즈</b>
+                        <i>특징 : 짝수 페이즈 공통 패널티</i>
+                        <p>근>체>속 순으로 스킬을 사용해야 합니다. 순서는 상관없지만 체>체 이런식으로 사용시 패널티가 생깁니다.
+                            3층에서의 신호 위반 패널티는 모든 아군 캐릭터에게 부식 디버프를 겁니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 1페이즈</b>
+                        <i>특징 : 딜 브레이크 등장</i>
+                        <p>추가타 스킬을 이용하거나 반격 스킬로 마수 턴에 큰 데미지를 입혀 쓰러뜨릴수도 있습니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 2페이즈</b>
+                        <i>특징 : 딜 브레이크 등장, 신호등 기믹</i>
+                        <p>신호를 어길 시 패널티가 발생합니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 3페이즈</b>
+                        <i>특징 : 딜 브레이크 등장</i>
+                        <p>3턴 이후 버프와 증폭 피해를 사용합니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 4페이즈</b>
+                        <i>특징 : 딜 브레이크 등장, 신호등 기믹, 부활</i>
+                        <p>신호를 어길 시 패널티가 발생하며 딜 브레이크가 있습니다.
+                            추가타 스킬을 이용하거나 반격 스킬로 마수 턴에 큰 데미지를 입혀 쓰러뜨릴수도 있습니다.
+                            체력 20% 이하로 남으면 모든 능력치가 10% 증가하며 체력을 최대로 회복합니다.
+                            2층 4페이즈와 마찬가지로 자세 스킬 사용시 공관능과 받피감이 부여되므로 보호막으로 반격피해를 회피하거나 그 전에 넘기시는걸 추천드립니다.
+                            신호등 사이클을 한바퀴 돌리면 자세가 해제됩니다.                                    
+                        </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+        </div>
+        
+
+        <div class="cbox step00">
+            <img src="/gcdb/img/subimg/beast/beast2.png" alt="에이크쉬르니르 이미지">
+            <div class="video">
+                <iframe
+                    src="https://www.youtube.com/embed/EGGvk88yAsI"
+                    title="초월 에이크쉬르니르 정석 공략"
+                    frameborder="0" allow="accelerometer;"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+            <div class="text">
+                <b>본 영상은 참고용 영상입니다.</b>
+                <p>매주 첫 입장은 무료, 이후 입장은 강물의 근원을 1개 소비하여 입장이 가능합니다.
+                    에이크쉬르니르 성물 15개를 만들면 1~3층 안돌고도 바로 4층 입장이 가능합니다.
+                    
+                    <span>주 공격 대상은 최대 체력이 제일 낮은 속력 속성 영웅입니다.</span><br>
+                    <b>영상 속 캐릭이 아닌 각 캐릭이 수행하는 역할을 중심적으로 봐주시면 됩니다.</b>                        
+                </p>
+            </div>
+        </div>
+
+        <div class="recdeck">
+            <h2>덱 편성 방법</h2>
+            <i>4층을 클리어하기 위한 덱으로 빠른 클리어를 목표로 하는게 아닌, 안정적인 클리어를 목표로 하는 덱 구성임을 안내드립니다.</i>
+            <ul>
+                <li><img src="/gcdb/img/subimg/beast/b23.png" alt="4층덱">
+                <div class="deckinfo">
+                    <h3>처음이거나 스펙이 부족해 조금은 안정적인 클리어를 원한다면</h3>
+                    <p>전용 캐릭인 <b>[뱀을 재우는 자] 세계뱀 요르문간드</b>외 <b>라그나로크 특징</b>을 가진 영웅으로 편성하는 걸 추천드립니다.
+                    1페이즈 원턴킬이 어렵다면 필살기 게이지 수급이 원활한 근력 메게르다나 안정적으로 버티게 해주는 체력 헬을 사용하는 것도 좋습니다.
+                    </p>
+                </div>
+                </li>
+            </ul>
+        </div>
+        <div class="recdeck">
+            <h2>추천 덱 편성</h2>
+            <i>4층을 빠르게 클리어 가능한 조합입니다.</i>
+            <ul>
+                <li><img src="/gcdb/img/subimg/beast/bd23.png" alt="4층덱">
+                <div class="deckinfo">
+                    <h3>4층 1페이즈를 원턴킬로!</h3>
+                    <p>토르의 2번 스킬 [썬더스톰] ▸ 티르의 2번 스킬 [리벨리온 심볼] ▸ 프레이의 2번 스킬 [레인 오브 블레이드] ▸ 토르의 1번 스킬 [라이트닝 시프트]
+                        순서로 스킬 사용하면 1페이즈 원턴킬이 가능하며 원턴킬에 실패한 경우 3층 4페이즈에서 티르와 프레이의 체력을 줄여 티르의 개성을 활용해
+                        부족한 데미지를 올릴 수 있습니다. 3층 4페이즈에서 신호를 어기며 부식딜을 쌓거나 일부러 반격당해 체력을 줄이면 됩니다.
+                    </p>
+                </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="cbox step1">
+            <h2>4층</h2>
+            <span>
+                <ul>
+                    <li><div class="text">
+                        <b>ㆍ 1페이즈</b>
+                        <i>특징 : 급류 디버프 주의</i>
+                        <p>스킬 사용 시 최대 생명력의 10% 피해를 주는 회색 디버프가 중첩으로 쌓입니다.
+                            빙결이나 필살기 사용시 해당 디버프는 해제됩니다.
+                            2페이즈를 위해 동일 속성 카드 2장이상을 준비하시면 됩니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 2페이즈</b>
+                        <i>특징 : 기존 신호등 기믹의 역순으로 진행됩니다. 회색 회복 불가</i>
+                        <p>한 턴에 하나의 속성카드만 사용해야 합니다. 다른 속성 카드 사용시 2턴간 공격불가 상태가 됩니다.
+                            <span class="red">근력</span>속성으로 2회이상 공격시 마수가 <span class="green">체력</span> 속성으로 받는 피해 감소가 제거됩니다.
+                            <span class="green">체력</span>속성으로 2회이상 공격시 마수가 <span class="blue">속력</span> 속성으로 받는 피해 감소가 제거됩니다.
+                            <span class="blue">속력</span>속성으로 2회이상 공격시 마수가 <span class="red">근력</span> 속성으로 받는 피해 감소가 제거됩니다.
+
+                            회색 회복 불가는 같은 속성 카드 2장 사용시 해제됩니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 3페이즈</b>
+                        <i>특징 : 에이크쉬르니르의 가호가 있다면 즉사기 회피</i>
+                        <p>홀수 턴마다 즉사기를 사용합니다. 같은 속성 카드를 3장 사용시 2턴간 에이크쉬르니르의 가호가 부여됩니다.
+                        </p>
+                        </div>
+                    </li>
+                    <li><div class="text">
+                        <b>ㆍ 4페이즈</b>
+                        <i>특징 : 불사, 받는 피해 고정</i>
+                        <p>신호등 한 사이클 당 마수에게 부식을 부여하고 불사를 하나 제거합니다.
+                            부식을 이용해 마수의 데미지 고정을 제거하고 이후에 강력한 카드를 사용해 체력을 순서대로 줄이시면 됩니다.
+                            
+                            마수에게 남은 체력에 따라 특정 속성에게 받는 피해 고정이 사라집니다.                                   
+
+                            80% ~ : 근력 속성 영웅에게 받는 피해 1 고정 제거
+                            60% ~ : 체력 속성 영웅에게 받는 피해 1 고정 제거
+                            20% ~ : 속력 속성 영웅에게 받는 피해 1 고정 제거
+                        </p>
+                        </div>
+                    </li>
+                </ul>
+            </span>
+        </div>
+    </div>
+</div>
+<footer>
+    <h2><a href="/gcdb/index"><img src="/gcdb/img/logof.png" alt="하단GCDB로고"></a></h2>
+    <div class="footerwrap">                    
+        <ul>
+            <li>본 사이트는 팬이 제작한 비공식 공략 사이트입니다.<br>
+                Netmarble과는 어떠한 공식적인 관계도 없으며,
+                사이트에 사용된 게임 관련 이미지, 데이터, 로고 및 상표에 대한 모든 권리는 Netmarble 및 해당 권리자에게 귀속됩니다.
+            </li>
+        </ul>
+        <address>© 2026 GrandCrossDataBase. Created & Operated by 비크벨의 아틀리에</address>
+    </div>
+</footer>
+    </div>
+
+</div>
+
+</body>
+</html>

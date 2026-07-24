@@ -1,0 +1,369 @@
+@charset "UTF-8";
+
+*{margin:0; padding:0; box-sizing: border-box;}
+ul,li,ol{list-style: none;}
+a {text-decoration: none;}
+body,h1,h2,h3,h4,h5,h6,button{
+    line-height: 1;
+}
+img,fieldset{
+    border:none;
+    vertical-align: middle; /* or display:block */
+}
+strong,em,b,i,address{
+    font-style: normal;
+    font-weight: normal;
+}
+table{border-collapse: collapse;}
+button{
+    border:none;
+    background-color: transparent;
+    cursor:pointer
+}
+p{
+    word-break: keep-all;
+}
+
+html{
+    background-color: rgb(107, 107, 107);
+}
+/* ********************************************* */
+
+.wrap{
+    width: 1600px;
+    height: 900px;
+    margin:0 auto;
+    background-image: url("../img/bg.jpg");
+    box-shadow: 0 4px 12px #2929299a;
+    display: flex;
+}
+
+
+/* ********************************************* */
+
+header{
+    width: 200px;
+    height: 100%;
+    background: linear-gradient(to right, rgb(50, 50, 50), rgb(65, 65, 65));
+}
+
+.headercon{
+    width: 160px;
+    height: 100px;
+    margin:0 auto;    
+}
+
+.headercon h2{
+    padding-top: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgb(83, 83, 83);
+}
+.headercon h2 a{
+    
+}
+.headercon h2 a img{
+    display: block;
+    height: 60px;
+}
+
+.menu{
+    box-shadow: 0px 1px 10px rgba(0,0,0,0.3);
+}
+.main{
+    width: 160px;
+    height: 50px;
+    text-align: center;    
+    background: linear-gradient(to right, rgb(128, 128, 128), rgb(153, 153, 153));
+}
+
+.main>li{
+    width: 160px;
+    height: 50px;
+    position:relative;
+    border-bottom: 1px solid #33333370;
+}
+.main>li>a{
+    display: block;
+    line-height: 50px;
+    color:#fff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.sub{
+    width: 160px;
+    position:absolute;
+    left:160px; top:0;
+    display: none;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.3);
+    z-index: 10;
+}
+.sub li{
+    width: 160px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: block;
+}
+.sub li a{
+    text-align: center;
+    line-height: 50px;
+    display: block;    
+    color:#fff !important;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.main li:hover{
+    background-color: gold;
+}
+.main li:hover a{
+    color:#333;
+}
+
+.sub li:hover{
+    background-color: rgb(148, 126, 56);
+}
+.sub li:hover a{
+    color:#fff;
+}
+
+/* ********************************************* */
+.area{
+    flex:1;
+    display: flex;
+    flex-direction: column;    
+}
+
+.content{
+    padding:50px;
+    padding-top: 100px;
+    overflow-y: auto;
+    margin:0 auto;
+}
+/* 1. 스크롤 바 전체 너비 */
+.content::-webkit-scrollbar {
+    width: 5px; 
+}
+
+/* 2. 스크롤 바 트랙 (배경) */
+.content::-webkit-scrollbar-track {
+    background-color: rgba(107, 63, 5, 0.1); /* 트랙 배경색 (필요 없으면 투명하게) */
+    
+    /* 핵심: 위아래에 투명한 테두리를 주어 높이를 줄임 */
+    border-top: 30px solid transparent;    /* 상단 여백 (원하는 만큼 조절) */
+    border-bottom: 30px solid transparent; /* 하단 여백 (원하는 만큼 조절) */
+    
+    /* 배경이 테두리 안쪽(Padding-box)에만 그려지도록 설정 */
+    background-clip: padding-box;
+    
+    border-radius: 5px;
+}
+
+/* 3. 스크롤 바 핸들 (움직이는 부분) */
+.content::-webkit-scrollbar-thumb {
+    background-color: #855611;
+    border-radius: 50px;    
+    /* 핸들도 트랙과 위치를 맞추기 위해 똑같은 테두리 설정 */
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    background-clip: padding-box;
+}
+
+.cbox{
+    width: 1200px;
+    height: auto;
+    border-bottom: 1px solid #333;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+}
+.cbox:last-child{
+    border:none;
+}
+
+.cbox h2{
+    font-size: 24px;
+    font-weight: bold;
+    padding-bottom: 20px;    
+}
+
+.cbox i{
+    font-size: 18px;
+    line-height: 25px;
+    white-space: pre-line;
+    word-break: break-word;
+}
+.cbox .text{
+    padding-top: 20px;    
+}
+
+.cbox span ul li{
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+.cbox span p, .cbox span i, .cbox span b{
+    display: block;
+    white-space: pre-line;
+    word-break: break-word;
+    line-height: 20px;
+    margin-top: 10px;
+    flex:1 1 100%;
+}
+.cbox img{
+    width: 150px;
+    height: auto;
+    display: block;
+    margin-right: 30px;
+    flex-shrink: 0;    
+}
+
+.cbox b{
+    font-weight: 700;
+    font-size: 20px;
+}
+.cbox i{
+    font-size: 18px;
+    font-weight: 500;
+    color:#222;
+}
+.cbox p{
+    white-space: pre-line;
+    word-break: break-word;
+}
+/* ------------------------- */
+.tip{
+    margin-top: 20px;
+}
+.tip h2{
+    font-size: 20px;
+    padding-bottom: 10px;
+    color:rgb(18, 21, 209)
+}
+.tip ul{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.tip ul li{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 30px 1fr;
+    column-gap: 15px;
+    row-gap: 8px;
+}
+.tip ul li p, .tip ul li b{
+    line-height: 30px;
+    text-align: left;
+    grid-column: 2;
+    margin-top: 10px;
+}
+.tip ul li b{
+    color:rgb(13 105 33);    
+}
+.tip ul li p{
+    line-height: 1.5;
+    font-size: 14px;
+}
+.tip ul li img{
+    grid-row: 1 / span 2;
+    width: 200px;
+    height: auto;
+    box-shadow: 0 4px 12px #2929299a;
+}
+.tip ul li i{
+    font-size: 12px;    
+}
+.tip ul li span{
+    font-weight: bold;
+}
+
+/* ------------------------- */
+
+.step0 b{
+    font-size: 16px;
+}
+
+/* ------------------------- */
+
+.step2 .text img{
+    width: 25px;
+    margin:0 10px;    
+}
+
+.step2 .text i{
+    flex: unset !important;
+    display: inline-flex;
+    align-items: center;
+}
+
+/* ------------------------- */
+
+
+/* ------------------------- */
+/* ------------------------- */
+/* ------------------------- */
+/* ------------------------- */
+
+
+/* ********************************************* */
+
+
+/* ********************************************* */
+footer{
+    flex-shrink: 0;
+    margin-top: auto;
+    width: 1400px;
+    height: 100px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+}
+
+footer h2{
+    width: 200px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+footer h2 a{
+    display: block;
+}
+footer h2 a img{
+    display: block;
+}
+
+.footerwrap{
+    width: calc(100% - 200px);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.footerwrap ul{
+    width: 100%;
+}
+.footerwrap ul li{
+    text-align: center;
+    color: #ccc;
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: normal;
+}
+
+address{
+    text-align: center;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1;
+}
+
+
+/* ********************************************* */
+
+
+/* ********************************************* */
+

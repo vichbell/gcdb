@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/style.css">
+    <!-- 페이지별 CSS -->
+    <link rel="stylesheet" href="/gcdb/css/sub_coupon.css">
+
+    <!-- JS -->
+    <script src="/gcdb/js/jquery-1.12.3.js"></script>
+    <script src="/gcdb/js/script.js"></script>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+    <div class="headercon">
+        <h2><a href="/gcdb/index"><img src="/gcdb/img/logo.png" alt="GCDB로고"></a></h2>
+        <div class="menu">
+            <ul class="main">
+                <li><a>게임의 기초</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/tutorial1">육성 기초</a></li>
+                        <li><a href="/gcdb/tutorial2">콘텐츠 해금</a></li>
+                        <li><a href="/gcdb/tutorial3">심화편</a></li>
+                        <li><a href="/gcdb/tutorial4">코인 상점 교환</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>섬멸전</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/raid1star">★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid2star">★★ 섬멸전</a></li>
+                        <li><a href="/gcdb/raid3star">★★★ 섬멸전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>마수전공략</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/beast1">흐레스벨그</a></li>
+                        <li><a href="/gcdb/beast2">에이크쉬르니르</a></li>
+                        <li><a href="/gcdb/beast3">스콜&하티</a></li>
+                        <li><a href="/gcdb/beast4">니드호그</a></li>
+                        <li><a href="/gcdb/beast5">라타토스크</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a>진각성</a>
+                    <ul class="sub">
+                        <li><a href="/gcdb/demongod">마신왕전</a></li>
+                        <li><a href="/gcdb/goddess">최고신전</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">장비</a>
+                    <ul class="sub">
+                        <li><a href="#">파밍하는 법</a></li>
+                        <li><a href="https://docs.google.com/spreadsheets/d/1HmhhjDijf7Giqn4h1joQffa75H56Rx1HE17XmuVnIr0/edit?gid=1231647131#gid=1231647131"  target="_blank">캐릭별 추천 장비</a></li>
+                    </ul>
+                </li>
+            </ul>
+<!-- 
+            <ul class="main">
+                <li><a href="#">LR캐릭도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="main">
+                <li><a href="#">성물도감</a>
+                    <ul class="sub">
+                        <li><a href="#">없앨수도</a></li>
+                    </ul>
+                </li>
+            </ul>
+-->
+            <ul class="main">
+                <li><a href="https://www.youtube.com/playlist?list=PLezksZbgFAR5CLN5K2CxdWcTvwHXgq8u9" target="_blank">주점악보</a>
+                    <!--
+                    <ul class="sub">
+                        <li><a href="#">임시링크</a></li>
+                    </ul>
+                    -->
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+
+
+    <div class="area">
+<div class="area">
+    <div class="content">                
+        <div class="cbox step1">
+            <h2>쿠폰 입력 방법</h2>
+            <a href="https://coupon.netmarble.com/nanakr" target="_blank"><img src="/gcdb/img/conbox/code.jpg" alt="코드입력"></a>
+            <p><span>(위 이미지 클릭 시 쿠폰 입력창으로 이동됩니다.)</span>
+                회원번호 입력 란에는 위에서 확인한 넷마블 ID를, 쿠폰번호 입력 란에는 쿠폰 번호를 입력하면 됩니다.
+                
+                <b>쿠폰 입력 후 보상은 재접속해야 우편함으로 전달됩니다.</b>
+            </p>
+        </div> <!-- step1 -->
+        <div class="cbox step2">
+            <h2>현재 사용 가능한 쿠폰</h2>
+            <ul>
+                <li><div class="cleft">777PERFECT  <button type="button" onclick="copyCoupon('777PERFECT')">복사하기</button></div><span>진각성 코인 3개, 전설인장 10개, 태초의 의지 선택상자 I 100개, 영웅 강화 물약(6성) 100개 | 27.05.20까지</span></li>
+                <li><div class="cleft">777LEGENDRE <button type="button" onclick="copyCoupon('777LEGENDRE')">복사하기</button></div><span>모루 1000개 | 27.04.22까지 </span></li>
+                <li><div class="cleft">777OURSPRING <button type="button" onclick="copyCoupon('777OURSPRING')">복사하기</button></div><span>전설 인장 100개 or LR 헬브람 | 27.03.25까지 </span></li>
+                <li><div class="cleft">777NIGHTMARE  <button type="button" onclick="copyCoupon('777NIGHTMARE')">복사하기</button></div><span>SSR 진화의 목걸이 77개 | 27.02.25까지 </span></li>
+                <li><div class="cleft">777FLAME <button type="button" onclick="copyCoupon('777FLAME')">복사하기</button></div><span>코스튬 강화 재료 랜덤 상자 77개 | 27.01.28까지 </span></li>
+                <li><div class="cleft">777INFINITE <button type="button" onclick="copyCoupon('777INFINITE')">복사하기</button></div><span>초각성 코인 100개 | 26.12.25까지 </span></li>
+                <li><div class="cleft">LIGHTNDARK <button type="button" onclick="copyCoupon('LIGHTNDARK')">복사하기</button></div><span>다이아 30개 | 26.11.19까지 </span></li>
+            </ul>
+        </div> <!-- step2 -->
+        <div class="cbox step0">
+            <h2>넷마블 ID 확인 하는 방법</h2>
+            <div class="step0img">
+                <img src="/gcdb/img/conbox/self.jpg" alt="레벨클릭">
+                <img src="/gcdb/img/conbox/netmarbleID.jpg" alt="넷마블아이디 확인">
+            </div>
+            <p>상단에 플레이어 레벨 또는 우측 하단에 메뉴 누른 후 플레이어 정보 터치 후
+                다시 한 번 플레이어 정보 터치 친구 코드 아래에 넷마블 ID를 복사
+            </p>
+        </div><!-- step0 -->
+    </div><!-- content -->
+</div><!-- area -->
+
+<footer>
+    <h2><a href="/gcdb/index"><img src="/gcdb/img/logof.png" alt="하단GCDB로고"></a></h2>
+    <div class="footerwrap">                    
+        <ul>
+            <li>본 사이트는 팬이 제작한 비공식 공략 사이트입니다.<br>
+                Netmarble과는 어떠한 공식적인 관계도 없으며,
+                사이트에 사용된 게임 관련 이미지, 데이터, 로고 및 상표에 대한 모든 권리는 Netmarble 및 해당 권리자에게 귀속됩니다.
+            </li>
+        </ul>
+        <address>© 2026 GrandCrossDataBase. Created & Operated by 비크벨의 아틀리에</address>
+    </div>
+</footer>
+    </div>
+
+</div>
+
+</body>
+</html>
