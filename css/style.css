@@ -34,7 +34,7 @@ html{
     width: 1600px;
     height: 100vh;
     margin: 0 auto;
-    background-image: url("../img/bg.jpg");
+    background-image: url("../img/bg.webp");
     box-shadow: 0 4px 12px #2929299a;
     display: flex;
 }
@@ -331,7 +331,7 @@ header{
     height: 100px;
     position: absolute;
     left: 0; top: 0;
-    background-image: url("../img/conbox/title.png");
+    background-image: url("../img/conbox/title.webp");
 }
 .conbox div span{
     position: absolute;
